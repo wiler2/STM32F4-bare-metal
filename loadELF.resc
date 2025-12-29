@@ -1,0 +1,14 @@
+:name: STM32_Reload
+
+# 1. Stop the CPU safely
+pause
+
+# 2. Reset the CPU (Move "Instruction Pointer" back to 0)
+sysbus.cpu Reset
+
+# 3. Clear the old code and load the new one
+# (Use $ORIGIN if the script is in the same folder as the elf)
+sysbus LoadELF $ORIGIN/firmware.elf
+
+# 4. Run!
+start

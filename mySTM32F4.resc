@@ -1,0 +1,14 @@
+:name: STM32F4 Discovery
+:description: My Bare Metal Setup
+
+# 1. Create the Machine
+using sysbus
+$name?="STM32F4"
+mach create $name
+
+# 2. Load the Board Definition (The Hardware)
+machine LoadPlatformDescription @platforms/boards/stm32f4_discovery.repl
+
+# 3. Connect the UART Window (The Serial Monitor)
+showAnalyzer sysbus.usart2
+

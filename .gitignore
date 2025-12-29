@@ -1,0 +1,15 @@
+# Ignore Build Output
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+
+# Ignore Tools
+compile_commands.json
+.cache/
+.clangd/
+
+# Ignore Editor temp files
+.nvim/
+*.swp
